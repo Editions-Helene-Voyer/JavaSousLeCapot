@@ -1,4 +1,5 @@
 Java sous le capot — Exemples de code
+
 Bienvenue sur le dépôt officiel des exemples de code et des projets pratiques accompagnant les livres de la série « Java sous le capot » par Hélène Voyer. Ce dépôt a été conçu pour apprendre comment les structures de données sont gérées dans la mémoire vive d'un ordinateur.
 
 📌 Objectif du dépôt
